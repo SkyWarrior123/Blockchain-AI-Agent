@@ -202,39 +202,5 @@ console.log("NFT Image URL:", nftImage);
 - LangChain
 - DALL-E
 
----
-
-## 📚 Documentation
-
-Explore the full documentation at [docs.blockchain-ai-agent.com](https://docs.blockchain-ai-agent.com).
-
----
-
-## 🛠️ Contributing
-
-We welcome contributions! Please follow the guidelines in [CONTRIBUTING.md](CONTRIBUTING.md) to submit a PR.
-
----
-
-## 🛡️ Security
-
-**Important**: This toolkit involves sensitive operations like private key handling. Always use it in a secure environment.
-
----
-
-## 🧧 Funding
-
-If you’d like to support this open-source project, please donate to the treasury wallet:
-
-- **Solana Address**: `5AhN9khvQDbepm3DyotLefYhE9AD5RnDSsHWpaJiGuq1`
-- **EVM Address**: `0xf7Da17CC5f2F7e8667c0dC2BbA50BFe08D277e43`
-
----
-
-# 👨‍💻 Author
-### 📞 Telegram: [0xOpsDev](https://t.me/its0xopsdev)   
-https://t.me/its0xopsdev
-
-
 
 Let me know if you'd like to tweak any section or add further customizations!
